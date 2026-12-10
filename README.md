@@ -106,6 +106,20 @@ TaskFlow was developed as a practical full-stack web development project to demo
 
 The project represents my continued growth in building functional web applications and solving everyday problems through software.
 
+## Application Screenshots
+
+### Login Page
+![TaskFlow Login](screenshots/Screenshot%20(43).png)
+
+### Dashboard
+![TaskFlow Dashboard](screenshots/Screenshot%20(44).png)
+
+### Task Management
+![TaskFlow Task Management](screenshots/Screenshot%20(45).png)
+
+### Task Creation
+![TaskFlow Task Creation](screenshots/Screenshot%20(46).png)
+
 ## Developer
 
 **James Kelechi**
